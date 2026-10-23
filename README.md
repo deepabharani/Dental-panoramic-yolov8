@@ -109,10 +109,10 @@ Two panoramic X-rays from the DENTEX **validation** split (CC BY-NC-SA 4.0, attr
 
 | Panoramic X-ray | Tooth enumeration (FDI numbers) | Disease detection |
 |---|---|---|
-| <img src="docs/48.jpg" width="300"> | <img src="docs/48_enumeration.jpg" width="300"> | <img src="docs/48_disease.jpg" width="300"> |
-| <img src="docs/52.jpg" width="300"> | <img src="docs/52_enumeration.jpg" width="300"> | <img src="docs/52_disease.jpg" width="300"> |
+| <img src="docs/1.png" width="300"> | <img src="docs/enumeration_1.jpg" width="300"> | <img src="docs/pathology_1.jpg" width="300"> |
+| <img src="docs/2.png" width="300"> | <img src="docs/enumeration_2.jpg" width="300"> | <img src="docs/pathology_2.jpg" width="300"> |
 
-The full text reports generated for these two images are in [`docs/48_report.txt`](docs/48_report.txt) and [`docs/52_report.txt`](docs/52_report.txt).
+The full text reports generated for these two images are in [`docs/dental_report_1.txt`](docs/dental_report_1.txt) and [`docs/dental_report_2.txt`](docs/dental_report_2.txt).
 
 ## Limitations
 
