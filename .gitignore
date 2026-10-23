@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+mlruns/
+test_images/
+test_results/
+.env 
+data/ 
+dentex/
